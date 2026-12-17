@@ -28,10 +28,10 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "JurnalTX",
-  "applicationCategory": "ProductivityApplication",
+  "applicationCategory": "Productivity, Application, Utility",
   "operatingSystem": "Linux, Windows",
-  "softwareVersion": "1.3.0",
-  "description": "Free desktop app for journaling and note taking, with Markdown, note links, and file uploads.",
+  "softwareVersion": "1.4.0",
+  "description": "Free desktop app for journaling and note taking, with Markdown, note links, orphan file detection, and file uploads.",
   "url": "https://jurnaltx.github.io/",
   "inLanguage": ["en", "id"],
   "offers": {
@@ -181,6 +181,19 @@ pre .c{color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--mute);font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(prefers-reduced-motion:reduce){.caret{animation:none}html{scroll-behavior:auto}}
+
+
+li img{
+  max-width: 600px;
+}
+
+.snapshot img{
+  max-width: 600px;
+}
+.snapshot {
+  text-align: center;
+}
+
 </style>
 </head>
 <body>
@@ -280,7 +293,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h1>A daily journal and notes, stored as plain Markdown files.</h1>
       <p class="lead">Writing, Attach files, and everything stays a <code>.md</code> file that belongs to you. <br>Free and Private.</p>
       <div class="cta">
-        <a class="btn" href="#download">Download version 1.3.0</a>
+        <a class="btn" href="#download">Download version 1.4.0</a>
         <a class="btn alt" href="#features">See features</a>
       </div>
       <p class="hint">Full Desktop App. Not a browser-based app.<br>Available for Linux and Windows.</p>
@@ -299,7 +312,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <div class="ed" id="ed">
           <div class="l h">This week's plan</div>
           <div class="l"><span class="t d">✅ Send the report</span></div>
-          <div class="l">⬜ Buy printer ink</div>
+          <div class="l">⬜ Become a millionare</div>
           <div class="l" id="typed"></div>
           <div class="pop" id="pop"><div>App research</div><div>Application form</div></div>
         </div>
@@ -373,6 +386,31 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section id="syntax">
   <div class="wrap">
     <div class="sec-h">
+      <h2>Snapshot</h2>
+      <div class="snapshot">
+        <small>Journal Page</small>
+        <img src="images/journal.png" alt="journal">
+      </div>
+      <div class="snapshot">
+        <small>Note View 1</small>
+        <img src="images/note_list.png" alt="note_list">
+      </div>
+      <div class="snapshot">
+        <small>Note View 2</small> 
+        <img src="images/note.png" alt="note">
+      </div>
+      <div class="snapshot">
+        <small>Settings Page</small>   
+        <img src="images/settings_page.png" alt="settings_page">
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="syntax">
+  <div class="wrap">
+    <div class="sec-h">
       <h2>New Features</h2>
       <p>
         New version sometimes brings new features:
@@ -383,10 +421,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li>
             <h3>Task List</h3>
             <p>Centralized all uncompleted task in journals and notes in one page. Once you make it as complete file, the task is automatically done on its source.</p>
+            <img src="images/tasklist_page.png" alt="tasklist_page">
           </li>
           <li>
             <h3>Orphan Files Purge</h3>
-            <p>Bulk clean orphaned files. Orphaned files are files stored in your Assets folder because you uploaded them, but now the link status to journals or notes is lost. This happens because the file link was removed from its source page. Or the page containing the file link has been deleted. So, the file loses its link status.</p>
+            <p>Bulk clean orphaned files. Orphaned files are files stored in your Assets folder because you uploaded them, but now the link status to journals or notes is lost. This happens because the file link was removed from its source page. Or the page containing the file link has been deleted. So, the file loses its link status. The orphaned file is marked by the chain break emoji ⛓️‍💥. You can delete them one by one or delete all the orphaned files by clicking the purge button.</p>
+            <img src="images/orphaned_example.png" alt="orphaned_example">
           </li>
         
           <li>
@@ -409,7 +449,38 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         
           <li>
             <h3>Expanded Supported Audio Format</h3>
-            <p>The song player supports more audio format such as: MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WMA, WV, ALAC, APE, TTA, and AIFF.</p>
+            <p>The song player supports more audio format such as: <b>MP3</b>, <b>OGG</b>, <b>OGX</b>, <b>OGA</b>, <b>M4A</b>, <b>AAC</b>, <b>WMA</b>, <b>OPUS</b>, <b>FLAC</b>, <b>WAV</b>, <b>WMA</b>, <b>WV</b>, <b>ALAC</b>, <b>APE</b>, <b>TTA</b>, and <b>AIFF</b>.</p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        <h3>Starting from v.1.4.0:</h3>
+        <ul>
+          <li>
+            <h3>Drag and Drop File or Image</h3>
+            <p>
+              Easily upload or save the file or image to application by dragging file or image to the application.
+            </p>
+          </li>
+          <li>
+            <h3>Make an alerts from the slash menu</h3>
+            <p>
+              You can easily make a quote alert from slash menu.
+            </p>
+            <img src="images/slash_menu.png" alt="slash_menu">
+          </li>
+          <li>
+            <h3>Audio Slider and its timer</h3>
+            <p>
+              The audio slider and its timer, like a standard player to play audio.
+            </p>
+          </li>
+          <li>
+            <h3>Graph View</h3>
+            <p>
+              A page that shows your journals and your notes with its each linking. It helps to identify the relationship between the notes or the journals. Hopefully, it becomes a consideration to find a solution or find a new idea from what you have written.
+            </p>
+            <img src="images/graphview_page.png" alt="graphview_page.png">
           </li>
         </ul>
       </p>
@@ -509,7 +580,7 @@ sudo apt update
 
 <footer>
   <div class="wrap">
-    <span>JurnalTX V1.3.0</span>
+    <span>JurnalTX V1.4.0</span>
     <a href="https://github.com/mrc24tx">mrc24tx</a>
   </div>
 </footer>

@@ -28,10 +28,10 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "JurnalTX",
-  "applicationCategory": "ProductivityApplication",
+  "applicationCategory": "Productivity, Application, Utility",
   "operatingSystem": "Linux, Windows",
-  "softwareVersion": "1.3.0",
-  "description": "Free desktop app for journaling and note taking, with Markdown, note links, and file uploads.",
+  "softwareVersion": "1.4.0",
+  "description": "Free desktop app for journaling and note taking, with Markdown, note links, orphan file detection, and file uploads.",
   "url": "https://jurnaltx.github.io/id.html",
   "inLanguage": ["en", "id"],
   "offers": {
@@ -180,6 +180,17 @@ pre .c{color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--mute);font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(prefers-reduced-motion:reduce){.caret{animation:none}html{scroll-behavior:auto}}
+
+li img{
+  max-width: 600px;
+}
+
+.snapshot img{
+  max-width: 600px;
+}
+.snapshot {
+  text-align: center;
+}
 </style>
 </head>
 <body>
@@ -279,7 +290,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h1>Jurnal harian dan catatan, tersimpan sebagai file Markdown.</h1>
       <p class="lead">Catat, lampirkan file, dan semuanya tetap berupa file <code>.md</code> milik Anda.<br>Gratis dan Personal.</p>
       <div class="cta">
-        <a class="btn" href="#download">Unduh versi 1.3.0</a>
+        <a class="btn" href="#download">Unduh versi 1.4.0</a>
         <a class="btn alt" href="#fitur">Lihat fitur</a>
       </div>
       <p class="hint">Aplikasi Desktop. Bukan aplikasi berbasis browser. <br>Tersedia untuk Linux dan Windows.</p>
@@ -368,6 +379,31 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
+<section id="syntax">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Snapshot</h2>
+      <div class="snapshot">
+        <small>Journal Page</small>
+        <img src="images/journal.png" alt="journal">
+      </div>
+      <div class="snapshot">
+        <small>Note View 1</small>
+        <img src="images/note_list.png" alt="note_list">
+      </div>
+      <div class="snapshot">
+        <small>Note View 2</small> 
+        <img src="images/note.png" alt="note">
+      </div>
+      <div class="snapshot">
+        <small>Settings Page</small>   
+        <img src="images/settings_page.png" alt="settings_page">
+      </div>
+    </div>
+  </div>
+
+</section>
+
 <section id="sintaks">
   <div class="wrap">
     <div class="sec-h">
@@ -380,26 +416,36 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <ul>
           <li>
             <h3>Task List</h3>
-            Centralized all uncompleted task in journals and notes in one page. Once you make it as complete file, the task is automatically done on its source.
-            Tampil tugas-tugas yang belum selesai dari seluruh Catatan dan Jurnal pada satu halaman. Ketika anda klik checkbox dari sebuah tugas yang belum selesai di halaman Task List dan merubahnya menjadi tugas yang sudah selesai, maka otomatis di halaman sumbernya juga berubah menjadi tugas yang sudah selesai.
+            <p>
+              Tampil tugas-tugas yang belum selesai dari seluruh Catatan dan Jurnal pada satu halaman. Ketika anda klik checkbox dari sebuah tugas yang belum selesai di halaman Task List dan merubahnya menjadi tugas yang sudah selesai, maka otomatis di halaman sumbernya juga berubah menjadi tugas yang sudah selesai.
+            </p>
+            <img src="images/tasklist_page.png" alt="tasklist_page">
           </li>
           <li>
             <h3>Pembersihan File Orphan</h3>
-            Selain anda dapat menghapus secara satu persatu, anda juga dapat melakukan pembersihan sekaligus seluruh file orphan. File orphan adalah file yang tersimpan di folder <code>Assets</code> anda karena anda sempat mengunggahnya melalui menu Upload File atau Upload Image dan sekarang telah kehilangan status linking nya dengan Catatan atau jurnal manapun. Hal ini terjadi karena link file di Catatan atau jurnal telah dihapus, Jurnal atau Catatan yang berisi link file telah dihapus.
+            <p>Selain anda dapat menghapus secara satu persatu, anda juga dapat melakukan pembersihan sekaligus seluruh file orphan. File orphan adalah file yang tersimpan di folder <code>Assets</code> anda karena anda sempat mengunggahnya melalui menu Upload File atau Upload Image dan sekarang telah kehilangan status linking nya dengan Catatan atau jurnal manapun. Hal ini terjadi karena link file di Catatan atau jurnal telah dihapus, Jurnal atau Catatan yang berisi link file telah dihapus. File orphan ditandai dengan emoji chain break ⛓️‍💥. Anda dapat menghapusnya satu per satu atau hapus file orphan sekaligus dengan tombol purge.</p>
+            <img src="images/orphaned_example.png" alt="orphaned_example">
           </li>
         
           <li>
             <h3>Pemutar Audio</h3>
-            Setelah anda memasukkan file audio ke dalam folder <code>Songs</code>, di dalam folder utama (Main Foler) anda, maka anda dapat memutarnya sambil mengetik atau membuat summary dari rekaman audio kegiatan pengajaran atau sesi meeting. Mendukung file audio dengan format MP3, WAV, FLAC, OPUS.
+            <p>Setelah anda memasukkan file audio ke dalam folder <code>Songs</code>, di dalam folder utama (Main Foler) anda, maka anda dapat memutarnya sambil mengetik atau membuat summary dari rekaman audio kegiatan pengajaran atau sesi meeting. Mendukung file audio dengan format MP3, WAV, FLAC, OPUS.</p>
           </li>
         </ul>
       </p>
       <p>
-        <h3>Dimulai dari v1.3.0:</h3>
+        <h3>Dimulai dari v1.4.0:</h3>
         <ul>
           <li>
             <h3>Page Break/Pemisah Halaman</h3>
             <p>Menampilkan batas kertas pada halaman jurnal atau catatan sehingga mempermudah pemenggalan bagian terhadap halaman. Sehingga ketika diekspor ke PDF, lebih rapih.</p>
+          </li>
+          <li>
+            <h3>Buat alert dari slash menu</h3>
+            <p>
+              Anda dapat membuat alert quote melalui slash menu.
+            </p>
+            <img src="images/slash_menu.png" alt="slash_menu">
           </li>
           <li>
             <h3>Ekspor ke HTML</h3>
@@ -408,7 +454,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         
           <li>
             <h3>Dukungan Diperluas untuk Format Audio</h3>
-            <p>Pemutar lagu mendukung lebih banyak format audio seperti: MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WMA, WV, ALAC, APE, TTA, and AIFF.</p>
+            <p>Pemutar lagu mendukung lebih banyak format audio seperti: <b>MP3</b>, <b>OGG</b>, <b>OGX</b>, <b>OGA</b>, <b>M4A</b>, <b>AAC</b>, <b>WMA</b>, <b>OPUS</b>, <b>FLAC</b>, <b>WAV</b>, <b>WMA</b>, <b>WV</b>, <b>ALAC</b>, <b>APE</b>, <b>TTA</b>, and <b>AIFF</b>.</p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        <h3>Dimulai dari v1.4.0:</h3>
+        <ul>
+          <li>
+            <h3>Drag and Drop File atau Gambar</h3>
+            <p>Drag file atau gambar ke Catatan, akan otomatis upload atau simpan file ke aplikasi. Gambar akan otomatis muncul preview.</p>
+          </li>
+          <li>
+            <h3>Graph View</h3>
+            <p>Tampilan node Catatan dan Jurnal beserta jalur hubungannya dalam bentuk grafis. Mempermudah dalam identifikasi keterkaitan dan diharapkan dapat dipergunakan untuk menemukan solusi atau ide baru.</p>
+            <img src="images/graphview_page.png" alt="graphview_page.png">
           </li>
         </ul>
       </p>
@@ -507,7 +567,7 @@ sudo apt update
 
 <footer>
   <div class="wrap">
-    <span>JurnalTX V1.3.0</span>
+    <span>JurnalTX V1.4.0</span>
     <a href="https://github.com/mrc24tx">mrc24tx</a>
   </div>
 </footer>

@@ -99,9 +99,9 @@
     [2, [['h', 0, '📄 ' + nt], ['h', 1, '📎 file.pdf'], ['w', 700], ['h', 0, d + '📄 ' + nt + e + ' 🗑️'], ['w', 600],
          ['h', 1, '📎 file.pdf 🔒 <span class="sv">' + L('kept in Assets', 'tetap di Assets') + e]]],
     /* Jurnal dan pencarian */
-    [3, [['h', 0, '📅 2026-11-16'], ['h', 1, '<i class="ph"></i><i class="ph"></i>'], ['w', 800],
-         ['h', 0, '📅 2026-11-17'], ['h', 1, '<i class="ph"></i>'], ['w', 800],
-         ['h', 0, '📅 2026-11-18'], ['h', 1, '<i class="ph"></i><i class="ph"></i><i class="ph"></i>']]],
+    [3, [['h', 0, '📆 2026-11-16'], ['h', 1, '<i class="ph"></i><i class="ph"></i>'], ['w', 800],
+         ['h', 0, '📆 2026-11-17'], ['h', 1, '<i class="ph"></i>'], ['w', 800],
+         ['h', 0, '📆 2026-11-18'], ['h', 1, '<i class="ph"></i><i class="ph"></i><i class="ph"></i>']]],
     [1, calSteps],
     [3, [['t', 0, '🔍 plan'], ['w', 350], ['h', 1, '2026-11-12 … <mark>plan</mark> …'], ['w', 350],
          ['h', 2, L('Project ideas', 'Ide proyek') + ' … <mark>plan</mark> …'], ['w', 600],
