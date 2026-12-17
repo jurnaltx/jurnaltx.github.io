@@ -192,12 +192,22 @@ li img{
   text-align: center;
 }
 
+.daftar{
+  text-align: left;
+  padding-left: 20px;
+  padding-right: 0;
+  margin-left: 0;
+}
+
 @media(max-width:720px){
   li img{
-    max-width: 340px;
+    max-width: 100%;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
   }
   .snapshot img{
-    max-width: 340px;
+    max-width: 100%;
   }
 }
 </style>
@@ -422,7 +432,7 @@ li img{
         <br>
         <br>
         <h3>Dimulai dari v1.2.0:</h3>
-        <ul>
+        <ul class="daftar">
           <li>
             <h3>Task List</h3>
             <p>

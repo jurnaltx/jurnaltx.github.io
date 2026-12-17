@@ -194,12 +194,22 @@ li img{
   text-align: center;
 }
 
+.daftar{
+  text-align: left;
+  padding-left: 20px;
+  padding-right: 0;
+  margin-left: 0;
+}
+
 @media(max-width:720px){
   li img{
-    max-width: 340px;
+    max-width: 100%;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
   }
   .snapshot img{
-    max-width: 340px;
+    max-width: 100%
   }
 }
 
@@ -426,7 +436,7 @@ li img{
         <br>
         <br>
         <h3>Starting from v1.2.0:</h3>
-        <ul>
+        <ul class="daftar">
           <li>
             <h3>Task List</h3>
             <p>Centralized all uncompleted task in journals and notes in one page. Once you make it as complete file, the task is automatically done on its source.</p>
